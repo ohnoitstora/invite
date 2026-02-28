@@ -1,0 +1,37 @@
+[
+    {
+        "event_name": "Launch Party",
+        "date_time": "2026-03-10 19:00",
+        "location": "Neon Rooftop, Zürich",
+        "description": "Celebrate the product launch with drinks, DJ, and demos.",
+        "icon": "🎉"
+    },
+    {
+        "event_name": "Birthday Bash",
+        "date_time": "2026-04-02 18:30",
+        "location": "Cafe Lumière, Bern",
+        "description": "Cake, friends, and live acoustic set.",
+        "icon": "🎂"
+    },
+    {
+        "event_name": "Concert Night",
+        "date_time": "2026-05-15 20:00",
+        "location": "Warehouse 7, Basel",
+        "description": "Underground electronic acts and light show.",
+        "icon": "🎶"
+    },
+    {
+        "event_name": "Art Expo",
+        "date_time": "2026-06-21 10:00",
+        "location": "Gallery Noir, Geneva",
+        "description": "Local artists showcase: installations and prints.",
+        "icon": "🎨"
+    },
+    {
+        "event_name": "Study Group",
+        "date_time": "2026-03-05 14:00",
+        "location": "Library Annex, Lausanne",
+        "description": "Focused study session: bring notes and coffee.",
+        "icon": "📚"
+    }
+]
